@@ -1,0 +1,485 @@
+/* body{
+    background-color: rgb(24, 4, 4);
+    overflow-y:hidden ;
+    overflow-x: hidden;
+
+}
+/* here we make the position  for our square box which is the outer part of the circle */
+/* .square{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left:130px;
+    margin-top:130px;
+    margin-right: 100px;;
+}
+h5{
+    color: aliceblue;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+
+}
+/* here we give coloring to the rotating circle */
+/* .square span:nth-child(1){
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient( #080707 50%,#f48989b3 40%);
+    box-shadow: 0 0 50px rgb(194, 189, 189),inset 0 0 50px rgb(248, 155, 6);
+    border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+    transition: 0.5s;
+    animation: animate1 3s linear infinite;
+}
+.square span:nth-child(2){
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient( #080707 50%, #f48989b3 40%);
+    box-shadow: 0 0 50px rgb(194, 189, 189),inset 0 0 50px rgb(244, 184, 89);
+    border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+    transition: 0.5s;
+    animation: animate2 4s linear infinite;
+}
+.square span:nth-child(3){
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient( #080707 50%, #f48989b3 40%);
+    box-shadow: 0 0 50px rgb(194, 189, 189),inset 0 0 50px rgb(248, 155, 6);
+    border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+    transition: 0.5s;
+    animation: animate3 6s linear infinite;
+} */
+/* @keyframes animate1{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes animate2{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes animate3{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+/* #inputorg{
+    margin-top: 65px;
+    height: 40px;
+} */
+/* 
+#chat-area, #inputorg {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 10px auto;
+    display: block;
+}
+
+#chat-area {
+    height: 300px;
+    overflow-y: auto;
+    background-color: #080707;
+    border: 1px solid rgb(235, 158, 34);
+    box-shadow: 0 0 20px rgb(244, 148, 89), inset 0 0 0px rgb(235, 158, 34);
+    border-radius: 8px;
+    padding: 10px;
+} */ 
+/* 
+#textinput{
+    background-color: #080707;
+    border-color: rgb(235, 158, 34);
+    box-shadow: 0 0 20px rgb(244, 148, 89),inset 0 0 0px rgb(235, 158, 34);
+    border-radius: 8px;
+    color: rgb(230, 227, 223);
+    padding: 3px 0px 3px 20px;
+    margin: 0px 20%;
+    height: 40px;
+    width: 60%;
+}
+.input-field{
+   background-color: transparent;
+   border : none;
+   width: 95%;
+   outline: none;
+   color:white;
+   font-family: cursive;
+}
+.glow-on-hover{
+    width: 25px;
+    height: 35px;
+    border: none;
+    outline: none;
+    color: rgb(235, 233, 229);
+    background-color: black;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 10px;
+    padding: 0px;
+    margin-left: 10px;
+}
+.glow-on-hover:before{
+    content: "";
+    background: linear-gradient(45deg, red , orange,yellow,green,aqua,blue,purple,pink,red);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    filter:blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 0;
+    transition: opacity .3s ease-in-out;
+    z-index: -1;
+    border-radius: 10px;
+}
+.glow-on-hover:active{
+    color: black;
+}
+.glow-on-hover:active:after{
+    background: transparent;
+}
+.glow-on-hover:hover:before{
+    opacity: 1;
+}
+.glow-on-hover:after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border-radius: 10px;
+    z-index: -1;
+}
+@keyframes glowing{
+    0%{
+        background-position: 0 0;
+    }
+    50%{
+        background-position: 400% 0;
+    }
+    100%{
+        background-position: 0 0;
+    }
+} */
+
+/* this is the css that applied when we have type something to the inputbox and wnat to chat */
+/* #jarvishood {
+    transition: all 0.5s;
+    
+    width: 200px;
+    height: 200px;
+    position: relative;
+    bottom: auto;
+    right: auto;
+} */
+
+/* #jarvishood.minimized {
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+} */
+
+/* #jarvishood {
+    transition: all 0.5s;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    bottom: auto;
+    right: auto;
+}
+#jarvishood.minimized {
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+} */
+/* 
+.user-message {
+    text-align: right;
+    background: #d1e7dd;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 70%;
+    margin-left: auto;
+}
+.ai-message {
+    text-align: left;
+    background: #f8d7da;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 70%;
+    margin-right: auto;
+}  */
+
+
+body {
+    background-color: rgb(24, 4, 4);
+    overflow-y: hidden;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+/* JARVIS HOLE */
+#jarvishood {
+    transition: all 0.5s;
+    width: 400px;
+    height: 400px;
+    margin: 40px auto 20px auto;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+#jarvishood.minimized {
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    margin: 0;
+    z-index: 1000;
+}
+#jarvishood.minimized:hover {
+    animation: motion 2s ease-in-out infinite alternate;
+}
+/* JARVIS ANIMATION (CIRCLES) */
+.square {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.square span:nth-child(1),
+.square span:nth-child(2),
+.square span:nth-child(3) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+    transition: 0.5s;
+}
+.square span:nth-child(1) {
+    background-image: radial-gradient(#080707 50%, #f48989b3 40%);
+    box-shadow: 0 0 50px rgb(194, 189, 189), inset 0 0 50px rgb(248, 155, 6);
+    animation: animate1 3s linear infinite;
+}
+.square span:nth-child(2) {
+    background-image: radial-gradient(#080707 50%, #f48989b3 40%);
+    box-shadow: 0 0 50px rgb(194, 189, 189), inset 0 0 50px rgb(244, 184, 89);
+    animation: animate2 4s linear infinite;
+}
+.square span:nth-child(3) {
+    background-image: radial-gradient(#080707 50%, #f48989b3 40%);
+    box-shadow: 0 0 50px rgb(194, 189, 189), inset 0 0 50px rgb(248, 155, 6);
+    animation: animate3 6s linear infinite;
+}
+@keyframes animate1 {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+@keyframes animate2 {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+@keyframes animate3 {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+@keyframes motion {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+/* CHAT AREA */
+#chat-area {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 10px auto;
+    height: 500px;
+    overflow-y: auto;
+    background-color: transparent;
+    border: 1px solid rgb(235, 158, 34);
+    box-shadow: 0 0 20px rgb(244, 148, 89), inset 0 0 0px rgb(235, 158, 34);
+    border-radius: 8px;
+    padding: 10px;
+    display: block;
+    margin-top: 20px;
+}
+
+/* CHAT MESSAGES */
+.user-message {
+    text-align: right;
+    background: #482501;
+    color: aliceblue;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 50%;
+    margin-left: auto;
+}
+/* .ai-message {
+    text-align: left;
+    color: aliceblue;
+    background: #280306;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 50%;
+    margin-right: auto;
+} */
+ .ai-message {
+    color: aliceblue;
+    text-align: left;
+    background: #280306;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 70%;
+    margin-right: auto;
+    word-break: break-word;   /* Add this */
+    white-space: pre-wrap;    /* Add this */
+    min-height: 24px;         /* Add this for minimum height */
+    display: block;           /* Ensure block display */
+}
+
+/* INPUT AREA */
+#inputorg {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+#textinput {
+    background-color: #080707;
+    border-color: rgb(235, 158, 34);
+    box-shadow: 0 0 20px rgb(244, 148, 89), inset 0 0 0px rgb(235, 158, 34);
+    border-radius: 8px;
+    color: rgb(230, 227, 223);
+    padding: 3px 0px 3px 20px;
+    margin: 40px 20%;
+    height: 40px;
+    width: 60%;
+    display: flex;
+    align-items: center;
+}
+.input-field {
+    background-color: transparent;
+    border: none;
+    width: 95%;
+    outline: none;
+    color: white;
+    font-family: cursive;
+}
+
+/* BUTTONS */
+.glow-on-hover {
+    width: 25px;
+    height: 35px;
+    border: none;
+    outline: none;
+    color: rgb(235, 233, 229);
+    background-color: black;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 10px;
+    padding: 0px;
+    margin-left: 10px;
+}
+.glow-on-hover:before {
+    content: "";
+    background: linear-gradient(45deg, red, orange, yellow, green, aqua, blue, purple, pink, red);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    filter: blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 0;
+    transition: opacity .3s ease-in-out;
+    z-index: -1;
+    border-radius: 10px;
+}
+.glow-on-hover:active {
+    color: black;
+}
+.glow-on-hover:active:after {
+    background: transparent;
+}
+.glow-on-hover:hover:before {
+    opacity: 1;
+}
+.glow-on-hover:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border-radius: 10px;
+    z-index: -1;
+}
+@keyframes glowing {
+    0% { background-position: 0 0; }
+    50% { background-position: 400% 0; }
+    100% { background-position: 0 0; }
+}
+
+/* HEADINGS */
+h5 {
+    color: aliceblue;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+#jarvishood.listening {
+    width: 500px;
+    height: 500px;
+    transition: all 0.5s;
+}
+#textinput.hidden {
+    display: none !important;
+}
+

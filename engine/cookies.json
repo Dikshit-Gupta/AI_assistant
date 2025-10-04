@@ -1,0 +1,67 @@
+[
+    {
+        "domain": ".huggingface.co",
+        "expirationDate": 1780851008,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "__stripe_mid",
+        "path": "/",
+        "sameSite": "strict",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "6b578d8c-89b7-4f57-b562-95725228d07abe9240"
+    },
+    {
+        "domain": ".huggingface.co",
+        "expirationDate": 1749660613,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "aws-waf-token",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "62fb89a5-c4bf-4ab1-bef4-44fbbc319d1c:BQoAeY911WsMAAAA:XXyBRHdzw1m2CMYzYBfPLs/ynA4V5K7NGiLwWkp67lpmdI9E7BzMGWn6IvZx4ydm3823jsHKO46wh0Nde4B2ahovH+lE7lKur6M677msCvLQJQRCqw7OdLl4WNejXAQziUT6VFKyeC2OAsyQewTbbz5WQO1bOoslwojrpD2jCsZhpNFaAhojPC/otjEzZKC6EE89blojgqt9ozBCal/i9eq4UMYp5dAryvqgPRLe8UygAsIf4tyAFdXDEvP9zI9MYxMHi68="
+    },
+    {
+        "domain": ".huggingface.co",
+        "expirationDate": 1749316808,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "__stripe_sid",
+        "path": "/",
+        "sameSite": "strict",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "48a6839e-247e-43a6-af93-29fa092841a95df008"
+    },
+    {
+        "domain": "huggingface.co",
+        "expirationDate": 1750095532.269683,
+        "hostOnly": true,
+        "httpOnly": true,
+        "name": "hf-chat",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "7abc4c04-4208-460e-9a30-30e5c119b7ad"
+    },
+    {
+        "domain": "huggingface.co",
+        "expirationDate": 1780420883.345246,
+        "hostOnly": true,
+        "httpOnly": true,
+        "name": "token",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "TiaCOebUGxaIDWTfyJCLZvJwzjHECyZNBCjeunWPtawbUWnnUsiUmQIXrCmZtxoXEzQipxucHXjTcxrRjObRsJvccKgYGdyYLCTkHNTSnOUlCJoBFGkKiQyAbfVooXiV"
+    }
+]
